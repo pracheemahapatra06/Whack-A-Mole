@@ -1,6 +1,6 @@
 # Whack-a-Mole Game
 
-A classic Whack-a-Mole game implemented in Java using Swing GUI framework. Test your reflexes by whacking moles while avoiding bombs and collecting bonus points!
+A classic Whack-a-Mole game implemented in Java using Swing GUI framework.
 
 ## Features
 
@@ -85,13 +85,3 @@ High scores are automatically saved to `scores.dat` in the working directory. Th
   - Mole: 70%
   - Bomb: 20%
   - Golden Mole: 10%
-
-## Troubleshooting
-
-- **Images not loading**: The game will use generated placeholders
-- **High scores not saving**: Check write permissions in the working directory
-- **GUI issues**: Ensure Java Swing is properly installed and configured
-
-## License
-
-This project is open source. Feel free to modify and distribute.
